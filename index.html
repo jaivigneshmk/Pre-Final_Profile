@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jai Vignesh M | IoT, Embedded Systems &amp; AI Engineer</title>
+    <meta
+      name="description"
+      content="Explore the engineering portfolio of Jai Vignesh M, an Electronics and Communication Engineering student focused on Embedded Systems, Industrial IoT, Artificial Intelligence and intelligent engineering solutions."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jai Vignesh M | IoT, Embedded Systems &amp; AI Engineer" />
+    <meta
+      property="og:description"
+      content="Building intelligent systems at the intersection of hardware, software &amp; connectivity. Featuring Sentinel-X, an AI Digital Safety Operating System concept for industrial environments."
+    />
+    <meta name="theme-color" content="#06070B" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('jv-portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          var savedPal = localStorage.getItem('jv-portfolio-palette');
+          var pal = savedPal === 'aurora' || savedPal === 'volt' || savedPal === 'sunset' || savedPal === 'cobalt' ? savedPal : 'aurora';
+          document.documentElement.setAttribute('data-palette', pal);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#06070B' : '#F6F7FB');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
